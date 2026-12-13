@@ -28,6 +28,11 @@
   },
   {
    "class": "stock",
+   "pattern": "editors/stock/characters/*",
+   "reason": "Rigged character models on the shared stock shelf (ONE-SOURCE.md section 4): reusable animated characters any editor, the game, or another Arnoldata app may use. First entry: the Chessmaster (editors/stock/characters/chessmaster/), added 2026-12-13."
+  },
+  {
+   "class": "stock",
    "pattern": "editors/ui-editor/ui_layout_default.json",
    "reason": "UI Editor factory-default layout seed. The live stock is detailed/ui_layout.json; this is the reset-to-factory source, labelled as such."
   },
