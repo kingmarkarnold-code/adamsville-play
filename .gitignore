@@ -1,0 +1,29 @@
+# Java / Gradle
+*.class
+*.jar
+*.war
+.gradle/
+build/
+out/
+bin/
+gen/
+
+# Android
+*.apk
+*.aab
+local.properties
+.idea/
+*.iml
+.gradle/
+app/build/
+captures/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+*.tmp

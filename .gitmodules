@@ -1,0 +1,3 @@
+[submodule "resources"]
+	path = resources
+	url = https://github.com/kingmarkarnold-code/adamsville-resources.git
